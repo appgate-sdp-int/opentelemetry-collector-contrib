@@ -9,7 +9,7 @@ require (
 	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/pdatatest v0.159.0
 	github.com/stretchr/testify v1.12.1
 	github.com/wk8/go-ordered-map/v2 v2.1.8
-	github.com/zeebo/xxh3 v1.1.0
+	github.com/zeebo/xxh3 v1.2.0
 	go.opentelemetry.io/collector/featuregate v1.65.1-0.20260827211935-bdb5c072803c
 	go.opentelemetry.io/collector/pdata v1.65.1-0.20260827211935-bdb5c072803c
 	go.opentelemetry.io/otel v1.46.0
